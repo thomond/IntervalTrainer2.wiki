@@ -1,0 +1,87 @@
+Welcome to the IntervalTrainer2 wiki!
+
+
+
+===== Topics =====
+
+
+{{pglist>.}}
+
+===== Projects =====
+
+{{pglist>:projects:android}}
+
+----
+
+   
+
+====== API ======
+
+===== AsyncTask =====
+
+[[https://developer.android.com/reference/android/os/AsyncTask|https://developer.android.com/reference/android/os/AsyncTask]]
+
+java.lang.Object\\
+↳ android.os.AsyncTask<Params, Progress, Result>
+
+  * Designed for run-once asyncrhouous ops
+  * Uses generic to provide parameters, progress and result Objects
+
+==== execute \\ added in API level 11 ====
+
+''public static void execute (Runnable runnable)''
+
+Convenience version of execute(Object) for use with a simple Runnable object. See execute(Object[]) for more information on the order of execution. \\ This method must be called from the main thread of your app.
+
+----
+
+===== Executor =====
+
+''public interface Executor''
+
+''java.util.concurrent.Executor''
+
+Known indirect subclasses
+
+[[https://developer.android.com/reference/java/util/concurrent/AbstractExecutorService.html|AbstractExecutorService]], [[https://developer.android.com/reference/java/util/concurrent/ExecutorService.html|ExecutorService]], [[https://developer.android.com/reference/java/util/concurrent/ForkJoinPool.html|ForkJoinPool]], [[https://developer.android.com/reference/java/util/concurrent/ScheduledExecutorService.html|ScheduledExecutorService]], [[https://developer.android.com/reference/java/util/concurrent/ScheduledThreadPoolExecutor.html|ScheduledThreadPoolExecutor]], [[https://developer.android.com/reference/java/util/concurrent/ThreadPoolExecutor.html|ThreadPoolExecutor]]
+
+From <[[https://developer.android.com/reference/java/util/concurrent/Executor|https://developer.android.com/reference/java/util/concurrent/Executor]]>
+
+''<font 11.0pt/Consolas;;inherit;;inherit>Executor executor = anExecutor(); \\
+executor.execute(new RunnableTask1()); \\
+executor.execute(new RunnableTask2()); \\
+…</font>''
+
+----
+
+===== Handler =====
+
+<font 11.0pt/Consolas;;inherit;;inherit>public class Handler</font>
+
+[[https://developer.android.com/reference/java/lang/Object.html|extends Object]]
+
+java.lang.Object \\
+↳ android.os.Handler
+
+<font 11.0pt/Consolas;;inherit;;inherit>Known direct subclasses</font>
+
+[[https://developer.android.com/reference/android/content/AsyncQueryHandler.html|AsyncQueryHandler]], [[https://developer.android.com/reference/android/content/AsyncQueryHandler.WorkerHandler.html|AsyncQueryHandler.WorkerHandler]], [[https://developer.android.com/reference/android/webkit/HttpAuthHandler.html|HttpAuthHandler]], [[https://developer.android.com/reference/android/webkit/SslErrorHandler.html|SslErrorHandler]]
+
+From <[[https://developer.android.com/reference/android/os/Handler|https://developer.android.com/reference/android/os/Handler]]>
+
+===== Countdown Timer =====
+<code java>
+ new CountDownTimer(30000, 1000) {
+
+     public void onTick(long millisUntilFinished) {
+         mTextField.setText("seconds remaining: " + millisUntilFinished / 1000);
+     }
+
+     public void onFinish() {
+         mTextField.setText("done!");
+     }
+  }.start();
+ </code>
+
+https://developer.android.com/reference/android/os/CountDownTimer
+
